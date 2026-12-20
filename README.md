@@ -6,7 +6,9 @@ AutoMC 帮你安排官服鸣潮每日任务、调用 OK-WW、记录运行结果�
 
 到 [官方下载页](https://github.com/940963818qieke-crypto/AutoMc-Releases/releases/latest)，下载 **`AutoMC-v版本号.zip`**，完整解压后打开顶层 **`AutoMC.exe`**。
 
-不要下载 `Source code` 当作程序，也不需要单独找 Core 或 Manager 包。当前版本为 **AutoMC 1.8.3，内含 Manager 1.2.1**，作者 TheOne。
+不要下载 `Source code` 当作程序，也不需要单独找 Core 或 Manager 包。当前版本为 **AutoMC 1.8.4，内含 Manager 1.2.1**，作者 TheOne。
+
+用千机链执行每日：在“设置 → 桌面快捷方式 → 运行每日”点击“复制 EXE 路径”，粘贴到脚本路径，启动参数留空。不要选管理器 `AutoMC.exe`。
 
 如果旧管理器停在“下载完成”却没有更新，请关闭 AutoMC，完整解压最新包到新目录并打开其中的 `AutoMC.exe`。同一 Windows 用户的已有配置仍保留；确认可用后将日常快捷方式指向新入口。
 
